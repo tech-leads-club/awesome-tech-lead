@@ -2792,7 +2792,7 @@ catalog:
         - staff
         - principal
       language: en_us
-    - url: https://github.com/Abhinav1299dev/small-team-engineering-handbook
+    - url: https://github.com/Abhinav1299dev/Engineering-handbook
       title: Small-Team Engineering Handbook
       author: Abhinav Yadav
       type: article
